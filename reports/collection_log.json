@@ -2052,5 +2052,22 @@
     "timestamp": "2026-12-01T05:43:55.242958",
     "status": "SKIPPED",
     "reason": "السوق مغلق"
+  },
+  {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T13:03:57.409990",
+    "status": "SUCCESS",
+    "stocks_collected": 168,
+    "stocks_expected": 178,
+    "coverage_pct": 94.4,
+    "advancing": 113,
+    "declining": 46,
+    "market_volume_sar_bn": 2.68,
+    "tasi_close": null,
+    "brent_close": null,
+    "saibor_3m": null,
+    "sectors_collected": 14,
+    "foreign_stocks": 20,
+    "dividend_announcements": 0
   }
 ]
