@@ -7309,5 +7309,17 @@
         "gap_days": 17
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T04:18:16.523129",
+    "status": "SKIPPED",
+    "reason": "السوق مغلق",
+    "summary": {
+      "critical": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    "issues": []
   }
 ]
