@@ -7357,5 +7357,17 @@
       "info": 0
     },
     "issues": []
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T05:38:10.096531",
+    "status": "SKIPPED",
+    "reason": "السوق مغلق",
+    "summary": {
+      "critical": 0,
+      "warnings": 0,
+      "info": 0
+    },
+    "issues": []
   }
 ]
