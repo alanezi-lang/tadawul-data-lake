@@ -2150,5 +2150,11 @@
     "sectors_collected": 14,
     "foreign_stocks": 20,
     "dividend_announcements": 0
+  },
+  {
+    "date": "2026-12-17",
+    "timestamp": "2026-12-16T22:37:02.925828",
+    "status": "SKIPPED",
+    "reason": "السوق مغلق"
   }
 ]
